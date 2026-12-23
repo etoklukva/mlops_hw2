@@ -1,0 +1,5 @@
+outs:
+- md5: e977ff4d09908de6459eb32b3fc7d609
+  size: 6415401
+  hash: md5
+  path: hotel_cancellation_model.joblib
