@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment
+.env
+
+# Logs
+logs/
+*.log
+
+# DVC cache and temporary files
+.dvc/cache/
+.dvc/tmp/

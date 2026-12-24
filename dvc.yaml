@@ -1,0 +1,15 @@
+stages:
+  train:
+    cmd: python -m scripts.train --data data/hotel_bookings.csv --artifacts artifacts/candidate
+    deps:
+      - data/hotel_bookings.csv
+      - app/features.py
+      - scripts/train.py
+      - params.json
+    params:
+      - params.json
+    outs:
+      - artifacts/candidate/hotel_cancellation_model.joblib
+      - artifacts/candidate/hotel_cancellation_metadata.json
+      - artifacts/candidate/test_predictions.csv
+      - artifacts/candidate/train_metrics.json
